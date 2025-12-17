@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EduSmart | Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo-box">
+            <img src="{{ url_for('static', filename='images/logo.png') }}" alt="School Logo">
+            <h2>ABC Public School</h2>
+        </div>
+
+        <ul class="menu">
+            <li class="active">Information</li>
+            <li>
+    <a href="{{ url_for('admin_students') }}">Students</a>
+</li>
+
+            <li>Teachers</li>
+            <li>Attendance</li>
+            <li>Examinations</li>
+            <li>Transport</li>
+            <li>Notices</li>
+            <li>Calendar</li>
+            <li>Reports</li>
+            <li>Settings</li>
+        </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+        <header class="topbar">
+            <input type="search" placeholder="Search...">
+            <div class="admin-info">
+    <img src="{{ url_for('static', filename='images/admin.png') }}" alt="Admin">
+    <span>Acde</span>
+</div>
+
+        </header>
+
+        <!-- INFO CARDS -->
+<section class="info-cards">
+
+    <div class="info-card blue">
+        <h4>Total Students</h4>
+        <h2>1,248</h2>
+    </div>
+
+    <div class="info-card green">
+        <h4>Total Teachers</h4>
+        <h2>78</h2>
+    </div>
+
+    <div class="info-card orange">
+        <h4>Attendance Today</h4>
+        <h2>92%</h2>
+    </div>
+
+    <div class="info-card purple">
+        <h4>Monthly Fees</h4>
+        <h2>₹ 3,000</h2>
+    </div>
+
+</section>
+
+<!-- CHARTS & PANELS -->
+<section class="dashboard-panels">
+
+    <div class="panel large">
+    <h3>Student Performance Overview</h3>
+    <img src="{{ url_for('static', filename='images/performance_chart.png') }}"
+         class="dashboard-img" alt="Performance Chart">
+</div>
+
+<div class="panel">
+    <h3>Attendance Summary</h3>
+    <img src="{{ url_for('static', filename='images/attendance_chart.png') }}"
+         class="dashboard-img" alt="Attendance Chart">
+</div>
+
+
+    <div class="panel">
+        <h3>Recent Notices</h3>
+        <ul class="notice-list">
+            <li>📌 Unit Test starts next week</li>
+            <li>📌 PTM on Friday</li>
+            <li>📌 Holiday on Monday</li>
+        </ul>
+    </div>
+
+</section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

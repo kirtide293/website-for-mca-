@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Admission Form | Admin</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div class="logo-box">
+            <img src="{{ url_for('static', filename='images/logo.png') }}">
+            <h3>ABC Public School</h3>
+        </div>
+
+        <ul class="menu">
+            <li><a href="/admin/dashboard">Information</a></li>
+            <li class="active"><a href="/admin/students">Students</a></li>
+            <li><a href="#">Teachers</a></li>
+            <li><a href="#">Attendance</a></li>
+            <li><a href="#">Examinations</a></li>
+            <li><a href="#">Transport</a></li>
+            <li><a href="#">Notices</a></li>
+        </ul>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+            <h2>Student Admission Form</h2>
+            <div class="admin-info">
+                <img src="{{ url_for('static', filename='images/admin.png') }}">
+                <span>Acde</span>
+            </div>
+        </div>
+
+        <!-- FORM PANEL -->
+        <div class="panel">
+
+            <form class="admission-form">
+
+                <!-- STUDENT DETAILS -->
+                <h3>Student Details</h3>
+                <div class="form-grid">
+                    <input type="text" placeholder="Admission Number" required>
+                    <input type="text" placeholder="Student Full Name" required>
+                    <input type="date" placeholder="Date of Birth">
+                    <select>
+                        <option>Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <!-- PARENT DETAILS -->
+                <h3>Parent Details</h3>
+                <div class="form-grid">
+                    <input type="text" placeholder="Father Name">
+                    <input type="text" placeholder="Mother Name">
+                    <input type="text" placeholder="Guardian Name (if any)">
+                </div>
+
+                <!-- ACADEMIC DETAILS -->
+                <h3>Academic Details</h3>
+                <div class="form-grid">
+                    <select>
+                        <option>Select Class</option>
+                        <option>I</option>
+                        <option>II</option>
+                        <option>III</option>
+                        <option>IV</option>
+                        <option>V</option>
+                    </select>
+
+                    <select>
+                        <option>Select Section</option>
+                        <option>A</option>
+                        <option>B</option>
+                        <option>C</option>
+                    </select>
+
+                    <input type="text" placeholder="Session (e.g. 2025-26)">
+                </div>
+
+                <!-- CONTACT DETAILS -->
+                <h3>Contact Details</h3>
+                <div class="form-grid">
+                    <input type="text" placeholder="Mobile Number">
+                    <input type="email" placeholder="Email Address">
+                    <input type="text" placeholder="Address">
+                </div>
+
+                <!-- BUTTONS -->
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">Save Admission</button>
+                    <button type="reset" class="btn-secondary">Reset</button>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

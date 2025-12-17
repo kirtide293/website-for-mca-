@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Update Class / Section | Admin</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div class="logo-box">
+            <img src="{{ url_for('static', filename='images/logo.png') }}">
+            <h3>ABC Public School</h3>
+        </div>
+
+        <ul class="menu">
+            <li><a href="/admin/dashboard">Information</a></li>
+            <li class="active"><a href="/admin/students">Students</a></li>
+            <li><a href="#">Teachers</a></li>
+            <li><a href="#">Attendance</a></li>
+            <li><a href="#">Examinations</a></li>
+            <li><a href="#">Transport</a></li>
+            <li><a href="#">Notices</a></li>
+        </ul>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <!-- TOP BAR -->
+        <div class="topbar">
+            <h2>Update Class / Section</h2>
+            <div class="admin-info">
+                <img src="{{ url_for('static', filename='images/admin.png') }}">
+                <span>Acde</span>
+            </div>
+        </div>
+
+        <!-- FORM PANEL -->
+        <div class="panel" style="max-width:700px; margin:auto;">
+            <h3>Student Academic Update</h3>
+
+            <form class="update-form">
+
+                <label>Admission Number</label>
+                <input type="text" value="AUTO-FILLED" disabled>
+
+                <label>Session</label>
+                <select required>
+                    <option value="">Select Session</option>
+                    <option>2024 - 25</option>
+                    <option>2025 - 26</option>
+                </select>
+
+                <label>Class</label>
+                <select required>
+                    <option value="">Select Class</option>
+                    <option>Nursery</option>
+                    <option>LKG</option>
+                    <option>UKG</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+                </select>
+
+                <label>Section</label>
+                <select required>
+                    <option value="">Select Section</option>
+                    <option>A</option>
+                    <option>B</option>
+                    <option>C</option>
+                </select>
+
+                <button type="submit" class="primary-btn">
+                    Update Details
+                </button>
+
+            </form>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

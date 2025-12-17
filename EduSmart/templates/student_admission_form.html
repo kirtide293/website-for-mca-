@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Admission Form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div class="logo-box">
+            <img src="{{ url_for('static', filename='images/logo.png') }}">
+            <h3>ABC Public School</h3>
+        </div>
+
+        <ul class="menu">
+            <li><a href="/admin/dashboard">Information</a></li>
+            <li class="active"><a href="/admin/students">Students</a></li>
+        </ul>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <div class="topbar">
+            <h2>Student Admission Form</h2>
+            <div class="admin-info">
+                <img src="{{ url_for('static', filename='images/admin.png') }}">
+                <span>Acde</span>
+            </div>
+        </div>
+
+        <div class="panel">
+
+            <form class="admission-form">
+
+                <h3>Basic Details</h3>
+
+                <div class="form-grid">
+                    <input type="text" placeholder="Admission Number">
+                    <input type="text" placeholder="Student Full Name">
+                    <input type="date" placeholder="Date of Birth">
+                    <input type="text" placeholder="Blood Group">
+                </div>
+
+                <h3>Parent Details</h3>
+
+                <div class="form-grid">
+                    <input type="text" placeholder="Father Name">
+                    <input type="text" placeholder="Mother Name">
+                    <input type="text" placeholder="Contact Number">
+                </div>
+
+                <h3>Academic Details</h3>
+
+                <div class="form-grid">
+                    <input type="text" placeholder="Session (e.g. 2024-25)">
+                    <input type="text" placeholder="Class">
+                    <input type="text" placeholder="Section">
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit">Save Admission</button>
+                    <button type="reset" class="secondary">Reset</button>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

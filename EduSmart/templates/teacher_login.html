@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Teacher Login | EduSmart</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Inter&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">EduSmart</div>
+</header>
+
+<!-- LOGIN SECTION -->
+<section class="login-section">
+
+    <div class="login-card">
+        <h2>Teacher Login</h2>
+        <p>Access your teaching dashboard</p>
+
+        <form method="POST" action="/teacher-login">
+    <input type="text" name="username" placeholder="Teacher ID" required>
+
+    <div class="password-box">
+        <input type="password" name="password" id="teacherPassword" placeholder="Password" required>
+        <input type="checkbox" onclick="togglePassword('teacherPassword')"> Show Password
+    </div>
+
+    <button type="submit">Login</button>
+
+    <p>Login to manage classes</p>
+</form>
+
+
+        <a href="/" class="back-link">← Back to Home</a>
+    </div>
+
+</section>
+
+</body>
+</html>

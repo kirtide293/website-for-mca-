@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>View Student Details | Admin</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div class="logo-box">
+            <img src="{{ url_for('static', filename='images/logo.png') }}">
+            <h3>ABC Public School</h3>
+        </div>
+
+        <ul class="menu">
+            <li><a href="/admin/dashboard">Information</a></li>
+            <li class="active"><a href="/admin/students">Students</a></li>
+            <li><a href="#">Teachers</a></li>
+            <li><a href="#">Attendance</a></li>
+            <li><a href="#">Examinations</a></li>
+            <li><a href="#">Transport</a></li>
+            <li><a href="#">Notices</a></li>
+        </ul>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <!-- TOP BAR -->
+        <div class="topbar">
+            <h2>Student Details</h2>
+            <div class="admin-info">
+                <img src="{{ url_for('static', filename='images/admin.png') }}">
+                <span>Acde</span>
+            </div>
+        </div>
+
+        <!-- STUDENT DETAILS PANEL -->
+        <div class="panel">
+
+            <h3>Basic Information</h3>
+            <div class="details-grid">
+                <div><strong>Admission No:</strong> 101</div>
+                <div><strong>Name:</strong> Rahul Sharma</div>
+                <div><strong>Date of Birth:</strong> 12-08-2014</div>
+                <div><strong>Gender:</strong> Male</div>
+            </div>
+
+            <h3>Academic Information</h3>
+            <div class="details-grid">
+                <div><strong>Class:</strong> 5</div>
+                <div><strong>Section:</strong> A</div>
+                <div><strong>Session:</strong> 2024–25</div>
+            </div>
+
+            <h3>Parent Information</h3>
+            <div class="details-grid">
+                <div><strong>Father Name:</strong> Suresh Sharma</div>
+                <div><strong>Mother Name:</strong> Sunita Sharma</div>
+                <div><strong>Contact:</strong> 9876543210</div>
+            </div>
+
+            <div class="form-actions">
+                <button onclick="window.print()" class="btn-primary">Print</button>
+                <a href="/admin/students">
+                    <button class="btn-secondary">Back</button>
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

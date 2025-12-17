@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Module | Admin</title>
+
+    <!-- Main Admin CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div class="logo-box">
+            <img src="{{ url_for('static', filename='images/logo.png') }}" alt="School Logo">
+            <h3>ABC Public School</h3>
+        </div>
+
+        <ul class="menu">
+            <li><a href="/admin/dashboard">Information</a></li>
+            <li class="active"><a href="/admin/students">Students</a></li>
+            <li><a href="#">Teachers</a></li>
+            <li><a href="#">Attendance</a></li>
+            <li><a href="#">Examinations</a></li>
+            <li><a href="#">Transport</a></li>
+            <li><a href="#">Notices</a></li>
+        </ul>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <!-- TOP BAR -->
+        <div class="topbar">
+            <h2>Student Module</h2>
+            <div class="admin-info">
+                <img src="{{ url_for('static', filename='images/admin.png') }}" alt="Admin">
+                <span>Acde</span>
+            </div>
+        </div>
+
+        <!-- SEARCH STUDENT -->
+        <form class="student-search" onsubmit="showStudentOptions(event)">
+    <input
+        type="text"
+        id="admissionNumber"
+        placeholder="Enter Admission Number"
+    >
+    <button type="submit">Search</button>
+</form>
+
+
+        <!-- STUDENT OPTIONS (HIDDEN INITIALLY) -->
+        <div class="panel" id="studentOptions" style="display:none;">
+            <h3>Student Options</h3>
+
+            <div class="student-options-grid">
+                <a href="/admin/admission-form" class="option-btn">Admission Form</a>
+                <a href="/admin/update-class" class="option-btn">Update Class / Section</a>
+                <a href="/admin/view-student" class="option-btn">View Student Details</a>
+                <a href="/admin/id-card" class="option-btn">ID Card Generator</a>
+                <a href="/admin/delete-student" class="option-btn danger">Delete Student</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- JS FILE -->
+<script src="{{ url_for('static', filename='js/admin.js') }}"></script>
+
+</body>
+</html>

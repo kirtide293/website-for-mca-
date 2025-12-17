@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EduSmart | Smart Academic System</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Inter&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">EduSmart</div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+    <!-- LEFT CONTENT -->
+    <div class="hero-text">
+        <h1>
+            Smarter Insights.<br>
+            Stronger Students.<br>
+            Smarter Schools.
+        </h1>
+
+        <p>
+            EduSmart is an intelligent academic management system designed to
+            enhance learning outcomes through smart insights.
+        </p>
+
+        <!-- BUTTONS -->
+        <div class="button-group">
+            <div class="top-buttons">
+                <a href="/student-login" class="btn student">Student Login</a>
+                <a href="/teacher-login" class="btn teacher">Teacher Login</a>
+            </div>
+
+            <a href="/admin-login" class="btn admin">Admin Login</a>
+        </div>
+    </div>
+
+    <!-- IMAGE -->
+    <div class="hero-image">
+        <img src="{{ url_for('static', filename='images/hero.png') }}" alt="School Management System">
+    </div>
+
+</section>
+
+</body>
+</html>
